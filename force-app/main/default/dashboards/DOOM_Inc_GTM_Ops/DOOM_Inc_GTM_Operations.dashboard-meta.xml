@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Dashboard xmlns="http://soap.sforce.com/2006/04/metadata">
+    <backgroundEndColor>#FFFFFF</backgroundEndColor>
+    <backgroundFadeDirection>Diagonal</backgroundFadeDirection>
+    <backgroundStartColor>#FFFFFF</backgroundStartColor>
+    <dashboardGridLayout>
+        <dashboardGridComponents>
+            <colSpan>6</colSpan>
+            <columnIndex>0</columnIndex>
+            <dashboardComponent>
+                <autoselectColumnsFromReport>true</autoselectColumnsFromReport>
+                <chartAxisRange>Auto</chartAxisRange>
+                <componentType>Bar</componentType>
+                <header>Pipeline by GTM Segment</header>
+                <report>DOOM_Inc_Reports/Leads_By_Segment</report>
+                <sortBy>RowValueDescending</sortBy>
+                <title>Lead Count by Segment</title>
+            </dashboardComponent>
+            <rowIndex>0</rowIndex>
+            <rowSpan>4</rowSpan>
+        </dashboardGridComponents>
+        <dashboardGridComponents>
+            <colSpan>6</colSpan>
+            <columnIndex>6</columnIndex>
+            <dashboardComponent>
+                <autoselectColumnsFromReport>true</autoselectColumnsFromReport>
+                <chartAxisRange>Auto</chartAxisRange>
+                <componentType>Donut</componentType>
+                <header>ICP Fit Breakdown</header>
+                <report>DOOM_Inc_Reports/Leads_By_ICP_Fit</report>
+                <sortBy>RowValueDescending</sortBy>
+                <title>Leads by ICP Fit</title>
+            </dashboardComponent>
+            <rowIndex>0</rowIndex>
+            <rowSpan>4</rowSpan>
+        </dashboardGridComponents>
+        <dashboardGridComponents>
+            <colSpan>6</colSpan>
+            <columnIndex>0</columnIndex>
+            <dashboardComponent>
+                <autoselectColumnsFromReport>true</autoselectColumnsFromReport>
+                <chartAxisRange>Auto</chartAxisRange>
+                <componentType>Bar</componentType>
+                <header>Open Lead Queue Depth</header>
+                <report>DOOM_Inc_Reports/Queue_Depth_By_Owner</report>
+                <sortBy>RowValueDescending</sortBy>
+                <title>Open Leads by Owner / Queue</title>
+            </dashboardComponent>
+            <rowIndex>4</rowIndex>
+            <rowSpan>4</rowSpan>
+        </dashboardGridComponents>
+        <dashboardGridComponents>
+            <colSpan>6</colSpan>
+            <columnIndex>6</columnIndex>
+            <dashboardComponent>
+                <autoselectColumnsFromReport>true</autoselectColumnsFromReport>
+                <chartAxisRange>Auto</chartAxisRange>
+                <componentType>Bar</componentType>
+                <header>SLA Breach Alerts</header>
+                <report>DOOM_Inc_Reports/SLA_Breach_Tasks</report>
+                <sortBy>RowValueDescending</sortBy>
+                <title>SLA Breach Tasks by Owner</title>
+            </dashboardComponent>
+            <rowIndex>4</rowIndex>
+            <rowSpan>4</rowSpan>
+        </dashboardGridComponents>
+        <numberOfColumns>12</numberOfColumns>
+        <rowHeight>4</rowHeight>
+    </dashboardGridLayout>
+    <dashboardType>SpecifiedUser</dashboardType>
+    <description>GTM Operations overview for DOOM Inc — segment pipeline, ICP fit, queue depth, and SLA breach alerts.</description>
+    <isGridLayout>true</isGridLayout>
+    <runningUser>hhmarble.e309ad58fd50@agentforce.com</runningUser>
+    <textColor>#000000</textColor>
+    <title>DOOM Inc GTM Operations</title>
+    <titleColor>#000000</titleColor>
+    <titleSize>12</titleSize>
+</Dashboard>

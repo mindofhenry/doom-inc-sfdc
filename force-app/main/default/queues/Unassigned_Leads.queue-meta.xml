@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Queue xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Unassigned_Leads</fullName>
+    <doesSendEmailToMembers>false</doesSendEmailToMembers>
+    <email>unassigned-leads@doom-inc.com</email>
+    <name>Unassigned Leads</name>
+    <queueMembers>
+        <users>
+            <user>hhmarble.e309ad58fd50@agentforce.com</user>
+        </users>
+    </queueMembers>
+    <queueSobject>
+        <sobjectType>Lead</sobjectType>
+    </queueSobject>
+</Queue>

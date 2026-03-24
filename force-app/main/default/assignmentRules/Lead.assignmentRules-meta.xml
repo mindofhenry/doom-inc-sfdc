@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AssignmentRules xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Lead</fullName>
+    <assignmentRule>
+        <fullName>DOOM Inc Lead Routing</fullName>
+        <active>true</active>
+
+        <!-- Rule 1: Enterprise + CISO → Sarah Chen (Enterprise AE) -->
+        <ruleEntry>
+            <assignedTo>sarah.chen@doom-inc.mock</assignedTo>
+            <assignedToType>User</assignedToType>
+            <booleanFilter>1 AND 2</booleanFilter>
+            <criteriaItems>
+                <field>Lead.GTM_Segment__c</field>
+                <operation>equals</operation>
+                <value>Enterprise</value>
+            </criteriaItems>
+            <criteriaItems>
+                <field>Lead.Persona__c</field>
+                <operation>equals</operation>
+                <value>CISO</value>
+            </criteriaItems>
+        </ruleEntry>
+
+        <!-- Rule 2: Enterprise + VP of Security → Sarah Chen (Enterprise AE) -->
+        <ruleEntry>
+            <assignedTo>sarah.chen@doom-inc.mock</assignedTo>
+            <assignedToType>User</assignedToType>
+            <booleanFilter>1 AND 2</booleanFilter>
+            <criteriaItems>
+                <field>Lead.GTM_Segment__c</field>
+                <operation>equals</operation>
+                <value>Enterprise</value>
+            </criteriaItems>
+            <criteriaItems>
+                <field>Lead.Persona__c</field>
+                <operation>equals</operation>
+                <value>VP of Security</value>
+            </criteriaItems>
+        </ruleEntry>
+
+        <!-- Rule 3: Enterprise + any other persona → Marcus Webb (Enterprise SDR) -->
+        <ruleEntry>
+            <assignedTo>marcus.webb@doom-inc.mock</assignedTo>
+            <assignedToType>User</assignedToType>
+            <criteriaItems>
+                <field>Lead.GTM_Segment__c</field>
+                <operation>equals</operation>
+                <value>Enterprise</value>
+            </criteriaItems>
+        </ruleEntry>
+
+        <!-- Rule 4: Mid-Market → Mid-Market Leads queue (Jordan Lee SDR works queue) -->
+        <ruleEntry>
+            <assignedTo>Mid_Market_Leads</assignedTo>
+            <assignedToType>Queue</assignedToType>
+            <criteriaItems>
+                <field>Lead.GTM_Segment__c</field>
+                <operation>equals</operation>
+                <value>Mid-Market</value>
+            </criteriaItems>
+        </ruleEntry>
+
+        <!-- Rule 5: Strategic → Strategic Leads queue (Dana Park AE works queue) -->
+        <ruleEntry>
+            <assignedTo>Strategic_Leads</assignedTo>
+            <assignedToType>Queue</assignedToType>
+            <criteriaItems>
+                <field>Lead.GTM_Segment__c</field>
+                <operation>equals</operation>
+                <value>Strategic</value>
+            </criteriaItems>
+        </ruleEntry>
+
+        <!-- Rule 6: Default catch-all → Unassigned Leads queue -->
+        <ruleEntry>
+            <assignedTo>Unassigned_Leads</assignedTo>
+            <assignedToType>Queue</assignedToType>
+            <criteriaItems>
+                <field>Lead.LastName</field>
+                <operation>notEqual</operation>
+                <value></value>
+            </criteriaItems>
+        </ruleEntry>
+
+    </assignmentRule>
+</AssignmentRules>

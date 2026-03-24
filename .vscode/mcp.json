@@ -1,0 +1,15 @@
+{
+  "servers": {
+    "salesforce-dx": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "@salesforce/mcp",
+        "--toolsets",
+        "all",
+        "--orgs",
+        "devorg"
+      ]
+    }
+  }
+}
